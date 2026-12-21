@@ -1,0 +1,118 @@
+patient_id,column,recipe,uncapped_value,published,generated,diff
+THA-S02,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,84.5,93.51433621787312,-9.01e+00
+THA-S03,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,64.0,63.97576579182717,2.42e-02
+THA-S04,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,68.0,67.95224583443168,4.78e-02
+THA-S05,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,62.2,62.20936396181621,-9.36e-03
+THA-S06,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,64.3,64.30238604027384,-2.39e-03
+THA-S07,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,50.5,50.512490586332994,-1.25e-02
+THA-S08,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,43.0,42.99882606583439,1.17e-03
+THA-S09,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,63.7,63.66076761632301,3.92e-02
+THA-S10,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,26.4,26.371829252228657,2.82e-02
+THA-S11,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,65.6,65.56713443076728,3.29e-02
+THA-S12,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,62.6,62.5644397510098,3.56e-02
+THA-S13,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,46.7,46.68030242199766,1.97e-02
+THA-S14,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,57.7,57.73136034727347,-3.14e-02
+THA-S15,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,44.3,44.26642808124927,3.36e-02
+THA-S16,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,41.8,41.78869915636394,1.13e-02
+THA-S17,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,68.6,68.62135299663768,-2.14e-02
+THA-S18,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,57.8,57.761187320902074,3.88e-02
+THA-S19,Phospho-MLKL Positivity (%),"normal 55.05 + 14.21 z, draws 0-17",,83.2,83.16814157564329,3.19e-02
+THA-S20,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",124.1809914041178,94.8,94.8,0
+THA-S21,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,88.4,88.42326527102381,-2.33e-02
+THA-S22,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,81.3,81.33957734368438,-3.96e-02
+THA-S23,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",107.21324640879504,94.8,94.8,0
+THA-S24,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,44.0,43.97680168832755,2.32e-02
+THA-S25,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,54.2,54.1503788707992,4.96e-02
+THA-S26,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,73.2,73.20196259672817,-1.96e-03
+THA-S27,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,83.0,82.97381787484758,2.62e-02
+THA-S28,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,78.8,78.81442623132632,-1.44e-02
+THA-S29,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,79.1,79.1417345826497,-4.17e-02
+THA-S30,Phospho-MLKL Positivity (%),"normal 75.71 + 18.6 z capped at 94.8, draws 18-28",,90.7,90.73333000519348,-3.33e-02
+THA-S02,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,191",3190.8574181775416,1.43e-01
+THA-S03,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,508",3507.720727559624,2.79e-01
+THA-S04,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,335",3334.6019273305337,3.98e-01
+THA-S05,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"2,872",2871.6217471819746,3.78e-01
+THA-S06,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"2,728",2727.7209674175647,2.79e-01
+THA-S07,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"2,622",2621.6924141789186,3.08e-01
+THA-S08,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,421",3421.4609224217143,-4.61e-01
+THA-S09,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,085",3084.606942778438,3.93e-01
+THA-S10,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"4,215",4214.982685345887,1.73e-02
+THA-S11,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,283",3283.35109691065,-3.51e-01
+THA-S12,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"4,268",4268.125279806957,-1.25e-01
+THA-S13,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"2,594",2593.772440014915,2.28e-01
+THA-S14,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,260",3260.2077227951504,-2.08e-01
+THA-S15,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"2,513",2513.479027578856,-4.79e-01
+THA-S16,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,150",3150.2052285791606,-2.05e-01
+THA-S17,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,725",3724.5511251656803,4.49e-01
+THA-S18,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,062",3062.305173598167,-3.05e-01
+THA-S19,Phospho-MLKL MFI (AU),"normal 3150 + 560 z, draws 29-46",,"3,132",3132.315679411457,-3.16e-01
+THA-S20,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"5,301",5300.871116783225,1.29e-01
+THA-S21,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"6,415",6414.586368012009,4.14e-01
+THA-S22,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,368",4368.408446691172,-4.08e-01
+THA-S23,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,261",4261.059248392187,-5.92e-02
+THA-S24,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,564",4563.650307396277,3.50e-01
+THA-S25,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,929",4928.799810779851,2.00e-01
+THA-S26,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,465",4465.208451109589,-2.08e-01
+THA-S27,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"5,233",5233.48936076787,-4.89e-01
+THA-S28,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"5,578",5578.359605969539,-3.60e-01
+THA-S29,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"4,135",4134.853048480669,1.47e-01
+THA-S30,Phospho-MLKL MFI (AU),"normal 4820 + 740 z, draws 47-57",,"6,199",6198.519462485526,4.81e-01
+THA-S01,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"9,951",9951,0
+THA-S02,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,374",11374,0
+THA-S03,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,985",10985,0
+THA-S04,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"9,546",9546,0
+THA-S05,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,167",11167,0
+THA-S06,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,082",11082,0
+THA-S07,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,056",12056,0
+THA-S08,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,521",11521,0
+THA-S09,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,538",11538,0
+THA-S10,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,297",10297,0
+THA-S11,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"9,878",9878,0
+THA-S12,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,569",11569,0
+THA-S13,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"9,965",9965,0
+THA-S14,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,083",12083,0
+THA-S15,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,778",10778,0
+THA-S16,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,618",10618,0
+THA-S17,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,904",11904,0
+THA-S18,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,211",10211,0
+THA-S19,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,288",10288,0
+THA-S20,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,087",12087,0
+THA-S21,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,553",11553,0
+THA-S22,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,853",11853,0
+THA-S23,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,765",11765,0
+THA-S24,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,251",12251,0
+THA-S25,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"9,582",9582,0
+THA-S26,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,137",12137,0
+THA-S27,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"10,882",10882,0
+THA-S28,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"11,167",11167,0
+THA-S29,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,244",12244,0
+THA-S30,Total CD45+ Cells Gated,"randint(9500, 12500), after the normals",,"12,443",12443,0
+THA-S02,SOFA (72 h),"randint(4, 10), after CD45+",,5,5,0
+THA-S03,SOFA (72 h),"randint(4, 10), after CD45+",,8,8,0
+THA-S04,SOFA (72 h),"randint(4, 10), after CD45+",,9,9,0
+THA-S05,SOFA (72 h),"randint(4, 10), after CD45+",,9,9,0
+THA-S06,SOFA (72 h),"randint(4, 10), after CD45+",,5,5,0
+THA-S07,SOFA (72 h),"randint(4, 10), after CD45+",,4,4,0
+THA-S08,SOFA (72 h),"randint(4, 10), after CD45+",,8,8,0
+THA-S09,SOFA (72 h),"randint(4, 10), after CD45+",,4,4,0
+THA-S10,SOFA (72 h),"randint(4, 10), after CD45+",,8,8,0
+THA-S11,SOFA (72 h),"randint(4, 10), after CD45+",,8,8,0
+THA-S12,SOFA (72 h),"randint(4, 10), after CD45+",,6,6,0
+THA-S13,SOFA (72 h),"randint(4, 10), after CD45+",,9,9,0
+THA-S14,SOFA (72 h),"randint(4, 10), after CD45+",,8,8,0
+THA-S15,SOFA (72 h),"randint(4, 10), after CD45+",,9,9,0
+THA-S16,SOFA (72 h),"randint(4, 10), after CD45+",,7,7,0
+THA-S17,SOFA (72 h),"randint(4, 10), after CD45+",,4,4,0
+THA-S18,SOFA (72 h),"randint(4, 10), after CD45+",,7,7,0
+THA-S19,SOFA (72 h),"randint(4, 10), after CD45+",,9,9,0
+THA-S20,SOFA (72 h),"randint(7, 14), after mild SOFA",,8,8,0
+THA-S21,SOFA (72 h),"randint(7, 14), after mild SOFA",,7,7,0
+THA-S22,SOFA (72 h),"randint(7, 14), after mild SOFA",,11,11,0
+THA-S23,SOFA (72 h),"randint(7, 14), after mild SOFA",,13,13,0
+THA-S24,SOFA (72 h),"randint(7, 14), after mild SOFA",,13,13,0
+THA-S25,SOFA (72 h),"randint(7, 14), after mild SOFA",,8,8,0
+THA-S26,SOFA (72 h),"randint(7, 14), after mild SOFA",,12,12,0
+THA-S27,SOFA (72 h),"randint(7, 14), after mild SOFA",,11,11,0
+THA-S28,SOFA (72 h),"randint(7, 14), after mild SOFA",,10,10,0
+THA-S29,SOFA (72 h),"randint(7, 14), after mild SOFA",,10,10,0
+THA-S30,SOFA (72 h),"randint(7, 14), after mild SOFA",,8,8,0
