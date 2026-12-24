@@ -22,6 +22,11 @@ def mean_sd(x):
     return m, sd
 
 
+def pop_sd(x):
+    m = sum(x) / len(x)
+    return math.sqrt(sum((v - m) ** 2 for v in x) / len(x))
+
+
 POS, MFI = 'Phospho-MLKL Positivity (%)', 'Phospho-MLKL MFI (AU)'
 groups = ['Non-frail', 'Mild frailty', 'Mod-severe frailty']
 pos = {g: [num(r[POS]) for r in rows if r['mFI Frailty Group'] == g] for g in groups}
@@ -41,12 +46,12 @@ obs(f'Rows: {len(rows)} patients; group sizes ' + ', '.join(f'{g} {len(pos[g])}'
 
 # 2-3. reported group summaries ("mild frailty: 58.6% +/- 14.2%; moderate-to-severe frailty: 78.4% +/- 18.6%")
 m, s = mean_sd(pos['Mild frailty'])
-obs(f'Mild frailty positivity, 18 rows: mean {m:.2f}, SD {s:.2f} (paper: 58.6 +/- 14.2). '
+obs(f'Mild frailty positivity, 18 rows: mean {m:.2f}, SD {s:.2f} (dividing by n: {pop_sd(pos["Mild frailty"]):.2f}) (paper: 58.6 +/- 14.2). '
     f'The generator scale for this block is 14.21.')
 m2, s2 = mean_sd(pos['Mild frailty'][1:])
 obs(f'Mild frailty positivity without THA-S02 (17 generated rows): mean {m2:.2f}, SD {s2:.2f}.')
 m, s = mean_sd(pos['Mod-severe frailty'])
-obs(f'Moderate-to-severe positivity, 11 rows: mean {m:.2f}, SD {s:.2f} (paper: 78.4 +/- 18.6). '
+obs(f'Moderate-to-severe positivity, 11 rows: mean {m:.2f}, SD {s:.2f} (dividing by n: {pop_sd(pos["Mod-severe frailty"]):.2f}) (paper: 78.4 +/- 18.6). '
     f'The generator scale for this block is 18.6.')
 obs(f'Non-frail positivity: {pos["Non-frail"][0]} (paper: 34.2).')
 

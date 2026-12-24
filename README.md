@@ -3,9 +3,9 @@
 **Summary**
 
 - 116 cells of Supplementary Table S1 equal the output of NumPy's legacy generator seeded with 101, rounded as printed: 57 of the 60 phospho-MLKL cells (positivity and MFI), all 30 "Total CD45+ Cells Gated" cells and 29 of the 30 SOFA scores.
-- One program, seeded once, makes them in table order: four `normal()` blocks for the phospho-MLKL columns (mild and moderate-to-severe frailty groups separately; the moderate-to-severe positivity is capped at 94.8), then `randint(9500, 12500)` for the CD45+ column, then `randint(4, 10)` and `randint(7, 14)` for the two groups' SOFA scores.
+- One program, seeded once, makes them column by column, in row order within each column: four `normal()` blocks for the phospho-MLKL columns (mild and moderate-to-severe frailty groups separately; the moderate-to-severe positivity is capped at 94.8), then `randint(9500, 12500)` for the CD45+ column, then `randint(4, 10)` and `randint(7, 14)` for the two groups' SOFA scores.
 - The supplement presents the table as "Individual patient-level phospho-MLKL flow cytometry data in post-THA sepsis patients", and the Results cite it as "detailed data in Supplementary Table S1". No statement that the values were generated was found.
-- The reported group SDs of phospho-MLKL positivity (14.2 and 18.6) equal the generator's scale constants (14.21 and 18.6), not the SDs of the printed values (14.56 and 16.17).
+- The reported SD of moderate-to-severe phospho-MLKL positivity (18.6) equals the generator's scale constant (18.6), not the SD of the printed values (16.17, or 15.42 dividing by n). The reported mild-group SD (14.2) fits both the scale constant (14.21) and the SD of the printed values when dividing by n (14.15; 14.56 dividing by n - 1).
 - Not reproduced: the single non-frail patient THA-S01 (positivity, MFI, SOFA), THA-S02's positivity (printed 84.5; the generator gives 93.5, and 84.5 is a value that makes the mild-group mean equal the reported 58.6), and the age, mFI score, sex, sepsis source and outcome columns.
 
 ## Paper
@@ -182,9 +182,9 @@ Built from `compare.csv` (THA-S01's unreproduced cells from `supplementary_table
 
 ```
 1. Rows: 30 patients; group sizes Non-frail 1, Mild frailty 18, Mod-severe frailty 11 (paper: n = 1, 18, 11).
-2. Mild frailty positivity, 18 rows: mean 58.61, SD 14.56 (paper: 58.6 +/- 14.2). The generator scale for this block is 14.21.
+2. Mild frailty positivity, 18 rows: mean 58.61, SD 14.56 (dividing by n: 14.15) (paper: 58.6 +/- 14.2). The generator scale for this block is 14.21.
 3. Mild frailty positivity without THA-S02 (17 generated rows): mean 57.08, SD 13.45.
-4. Moderate-to-severe positivity, 11 rows: mean 78.39, SD 16.17 (paper: 78.4 +/- 18.6). The generator scale for this block is 18.6.
+4. Moderate-to-severe positivity, 11 rows: mean 78.39, SD 16.17 (dividing by n: 15.42) (paper: 78.4 +/- 18.6). The generator scale for this block is 18.6.
 5. Non-frail positivity: 34.2 (paper: 34.2).
 6. Jonckheere-Terpstra trend test on the 30 positivity values: J = 189.0, z = 3.16, two-sided P = 0.0016, one-sided P = 0.00078 (paper: P = 0.003).
 7. Mild frailty MFI (AU), 18 rows: mean 3220.2, SD 494.4 (the paper reports no MFI summary; generator constants 3150 + 560 z).
@@ -206,7 +206,7 @@ Built from `compare.csv` (THA-S01's unreproduced cells from `supplementary_table
 
 In short:
 
-- The reported mild-group positivity mean (58.6) matches the 18 printed values (58.61), but the reported SD (14.2) does not (14.56); 14.2 is the generator's scale 14.21 rounded (observation 2). The reported moderate-to-severe mean (78.4) matches the printed values (78.39), but the reported SD (18.6) does not (16.17); 18.6 is the generator's scale (observation 4).
+- The reported mild-group positivity mean (58.6) matches the 18 printed values (58.61), and the reported SD (14.2) fits both the generator's scale 14.21 and the SD of the printed values dividing by n (14.15), though not dividing by n - 1 (14.56) (observation 2). The reported moderate-to-severe mean (78.4) matches the printed values (78.39), but the reported SD (18.6) does not (16.17, or 15.42 dividing by n); 18.6 is the generator's scale (observation 4).
 - Only a THA-S02 positivity between 83.50 and 85.30 gives the reported mild mean of 58.6; the printed 84.5 is in that range and the generated 93.51 is not (observation 13).
 - The Jonckheere-Terpstra test on the printed positivity values gives two-sided P = 0.0016 (normal approximation with tie correction), against the reported P = 0.003 (observation 6).
 - The table's counts of sepsis source, 30-day deaths and ICU outcomes per frailty group differ from the article's Table 2 for the same 30 patients in every row compared; for example Table S1 has 10 urinary tract infections in the mild group and none in the moderate-to-severe group, Table 2 has 6 and 3 (observations 15-20).
